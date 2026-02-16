@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1771240097444,
+      "tag": "0000_create-users",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1771240497647,
+      "tag": "0001_wide_unicorn",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1771241246183,
+      "tag": "0002_glorious_catseye",
+      "breakpoints": true
+    }
+  ]
+}
